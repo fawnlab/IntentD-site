@@ -24,7 +24,7 @@ export const API_BASE_URL = IS_PROD
  * first and then hands it to the portal (with retries), so a message is never lost while the portal or the server
  * is down. Empty in dev: the form then talks to the local portal directly.
  */
-export const CONTACT_INTAKE_URL = IS_PROD ? 'https://hadeshound-watchdog.hadeshound-team.workers.dev/intake/intentd' : '';
+export const CONTACT_INTAKE_URL = IS_PROD ? 'https://ops.fawnlab.dev/intake/intentd' : '';
 
 /**
  * The dashboard, which lives on its own origin so its code never mixes with
