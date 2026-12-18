@@ -99,6 +99,6 @@ export function footerColumns(): FooterColumn[] {
 }
 
 /** Single source for the support address used across pages. */
-export const SUPPORT_EMAIL = 'support@intentd.net';
-export const SALES_EMAIL = 'sales@intentd.net';
-export const PRIVACY_EMAIL = 'privacy@intentd.net';
+export const SUPPORT_EMAIL = 'info@intentd.net';
+export const SALES_EMAIL = 'info@intentd.net';
+export const PRIVACY_EMAIL = 'info@intentd.net';
